@@ -11,6 +11,7 @@ import {BrowserRouter, Routes, Route} from "react-router-dom"
 import Home from './Components/Home'
 import Contact from './Components/Contact'
 import Gallery from './Components/Gallery'
+import ScrollToTop from './Components/ScrollToTop'
 
 
 function App() {
@@ -25,8 +26,10 @@ function App() {
         <Properties /> */}
 
         <BrowserRouter>
+        <ScrollToTop />
          <Navbar />
         <Routes>
+          <Route path="/" element={<Home />}/>
           <Route path="/about" element={<AboutUs />}/>
           <Route path="/properties" element={<Properties />}/>
           <Route path="/gallery" element={<Gallery />}/>

@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 function Footer() {
     return (
         <div>
-            <footer className="bg-gradient-to-r from-[#062f2f] to-[#021c1c] text-gray-300 mt-5">
+            <footer className="bg-gradient-to-r from-[#062f2f] to-[#021c1c] text-gray-300">
 
                 {/* Top Section */}
                 <div className=" px-6 py-12 grid md:grid-cols-3 gap-10">
@@ -28,7 +28,7 @@ function Footer() {
                         </h3>
                         <ul className="space-y-2">
                             <li><Link to="/" className="hover:text-orange-400">Home</Link></li>
-                            <li><Link to="/about" className="text-orange-400 underline">About Us</Link></li>
+                            <li><Link to="/about" className="hover:text-orange-400">About Us</Link></li>
                             <li><Link to="/properties" className="hover:text-orange-400">Properties</Link></li>
                             <li><Link to="/gallery" className="hover:text-orange-400">Gallery</Link></li>
                             <li><Link to="/contact" className="hover:text-orange-400">Contact</Link></li>
