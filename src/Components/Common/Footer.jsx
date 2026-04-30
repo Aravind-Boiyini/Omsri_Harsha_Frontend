@@ -8,7 +8,7 @@ function Footer() {
             <footer className="bg-gradient-to-r from-[#062f2f] to-[#021c1c] text-gray-300 mt-5">
 
                 {/* Top Section */}
-                <div className=" px-6 py-12 grid md:grid-cols-3 gap-10">
+                <div className=" px-6 py-12 grid md:grid-cols-3 gap-10 ml-15">
 
                     {/* Left */}
                     <div>
@@ -22,7 +22,7 @@ function Footer() {
                     </div>
 
                     {/* Middle */}
-                    <div>
+                    <div className="ml-15">
                         <h3 className="text-orange-400 text-sm font-semibold mb-4 tracking-wide">
                             QUICK LINKS
                         </h3>
