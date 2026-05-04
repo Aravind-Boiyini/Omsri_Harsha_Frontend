@@ -4,9 +4,17 @@ import office from "../assets/OfficeInterior.png";
 import Architecture from "../assets/Architecture.png";
 import livingSpace from "../assets/livingSpace.png";
 import { useNavigate } from "react-router-dom";
+import mobileproperty from "../assets/mobileproperty.png";
+import featuredproperty1 from "../assets/featuredproperty1.png";
+import featuredproperty2 from "../assets/featurerdpropety2.png";
+import featuredproperty3 from "../assets/featuredproperty3.png";
+import { BadgeCheck, ShieldCheck, Building2, Users } from "lucide-react";
+
+import handimage from "../assets/handshakeimg.jpg";
+
 
 function Home() {
-    const navigate = useNavigate()
+  const navigate = useNavigate()
 
   const services = [
     {
@@ -160,11 +168,18 @@ function Home() {
               aspirational living with Omshree Harsha's premium real estate
               developments.
             </p>
-            <div className="mt-8 flex gap-4">
-              <button className="bg-orange-500 hover:bg-orange-600 text-black px-6 py-3 rounded-md font-medium flex items-center gap-2" onClick={() => navigate('/properties')}>
+            <div className="mt-8 flex gap-3">
+              <button
+                className="bg-orange-500 hover:bg-orange-600 text-black px-3 py-1.5 text-xs md:px-6 md:py-3 md:text-base rounded-md font-medium flex items-center gap-2"
+                onClick={() => navigate('/properties')}
+              >
                 Explore Properties →
               </button>
-              <button className="border border-white text-white px-6 py-3 rounded-md hover:bg-white hover:text-black transition" onClick={() => navigate('/contact')}>
+
+              <button
+                className="border border-white text-white px-3 py-1.5 text-xs md:px-6 md:py-3 md:text-base rounded-md hover:bg-white hover:text-black transition"
+                onClick={() => navigate('/contact')}
+              >
                 Contact Us
               </button>
             </div>
@@ -174,7 +189,7 @@ function Home() {
 
       {/* ───── LEGACY SECTION ───── */}
       <div
-        className="bg-[#FBF9F4] flex items-center justify-center px-10"
+        className="bg-[#FBF9F4] hidden md:flex  flex items-center justify-center px-10"
         style={{ fontFamily: "'Inter', sans-serif" }}
       >
         <div className="rounded-sm w-full max-w-6xl bg-[#FBF9F4] mt-20 mb-20">
@@ -246,7 +261,7 @@ function Home() {
                   <span className="text-sm font-semibold text-[#1a2e3b]">
                     Client Centric
                   </span>
-                </div> 
+                </div>
               </div>
 
               {/* CTA */}
@@ -258,8 +273,81 @@ function Home() {
         </div>
       </div>
 
+      {/*  Mobile Stats Section */}
+      <div className="md:hidden  py-12 flex flex-col items-center gap-12">
+
+        <div className="text-center">
+          <p className="text-4xl font-bold text-[#1a2e3b]">4+</p>
+          <p className="text-xs tracking-[0.2em] text-gray-500 uppercase mt-2">
+            Years Experience
+          </p>
+        </div>
+
+        <div className="text-center">
+          <p className="text-4xl font-bold text-[#1a2e3b]">200+</p>
+          <p className="text-xs tracking-[0.2em] text-gray-500 uppercase mt-2">
+            Properties
+          </p>
+        </div>
+
+        <div className="text-center">
+          <p className="text-4xl font-bold text-[#1a2e3b]">150+</p>
+          <p className="text-xs tracking-[0.2em] text-gray-500 uppercase mt-2">
+            Happy Clients
+          </p>
+        </div>
+
+      </div>
+
+      {/*  Mobile Legacy Section */}
+      <div className="md:hidden  px-4 py-10">
+
+
+        <div className="w-full h-[260px] rounded-xl overflow-hidden mb-6">
+          <img
+            src={office}
+            alt="Office"
+            className="w-full h-full object-cover"
+          />
+        </div>
+
+
+        <p className="text-[10px] tracking-[0.2em] text-[#c8a84b] uppercase mb-2">
+          Our Legacy
+        </p>
+
+        <h2
+          className="text-xl font-bold text-[#1a2e3b] leading-snug mb-4"
+          style={{ fontFamily: "'Playfair Display', serif" }}
+        >
+          4+ Years of Real <br /> Estate Excellence
+        </h2>
+
+        <p className="text-xs text-gray-600 leading-relaxed mb-4">
+          Omshree Harsha has built a reputation on the pillars of integrity and visionary design.
+          Our journey began with a simple mission: to bridge the gap between architectural
+          aspiration and reality. Over the past four years, we have evolved into a trusted name,
+          specializing in high-yield properties and bespoke residential developments.
+        </p>
+
+        <p className="text-xs text-gray-600 leading-relaxed mb-6">
+          We don’t just sell property; we curate lifestyles. Our deep understanding of market
+          dynamics combined with an uncompromising commitment to quality ensures every project
+          we touch becomes a landmark.
+        </p>
+
+
+        <button
+          onClick={() => navigate('/about')}
+          className="bg-[#1a2e3b] text-white text-xs px-4 py-2 rounded-md"
+        >
+          READ MORE
+        </button>
+
+      </div>
+
       {/* ───── CORE SERVICES SECTION ───── */}
-      <div className="bg-[#f5f3EE] flex items-center justify-center">
+      <div className="bg-[#f5f3EE] hidden md:flex  items-center justify-center">
         <div className="w-full max-w-6xl mb-20">
           <div className="text-center mb-10 mt-20">
             <p className="text-xs font-semibold tracking-[0.2em] text-[#c8a84b] uppercase mb-2">
@@ -322,9 +410,414 @@ function Home() {
         </div>
       </div>
 
+      <div className=" px-4 py-12 md:hidden">
+
+        <div className="text-center mb-8">
+          <p className="text-[10px] tracking-[0.2em] text-[#c8a84b] uppercase mb-2">
+            SPECIALIZATIONS
+          </p>
+          <h2
+            className="text-2xl font-bold text-[#1a2e3b]"
+            style={{ fontFamily: "'Playfair Display', serif" }}
+          >
+            Our Offerings
+          </h2>
+        </div>
+
+        {/* Cards */}
+        <div className="flex flex-col gap-5">
+          {services.slice(0, 3).map((service, index) => (
+            <div
+              key={index}
+              className={`p-6 rounded-sm ${index === 1
+                ? "bg-[#0f2d44] text-white"
+                : "bg-[#dfe3ea] text-[#1a2e3b]"
+                }`}
+            >
+              {/* Icon */}
+              <div className="mb-4 text-[#c8a84b] text-xl">
+                {service.icon}
+              </div>
+
+              {/* Title */}
+              <p className="text-sm font-semibold mb-1">
+                {service.title}
+              </p>
+
+              {/* Description */}
+              <p
+                className={`text-xs leading-relaxed ${index === 1 ? "text-gray-300" : "text-gray-600"
+                  }`}
+              >
+                {service.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="md:hidden b px-4 py-6">
+        {/* Card */}
+        <div className="border border-gray-300 p-4 bg-[#e9e9e9]">
+
+
+          <span className="inline-block bg-[#e5c07b] text-[10px] px-3 py-1 mb-3">
+            NEW ARRIVAL
+          </span>
+
+
+          <h2
+            className="text-xl font-semibold text-[#1a2e3b] mb-2"
+            style={{ fontFamily: "'Playfair Display', serif" }}
+          >
+            Luxury Villas
+          </h2>
+
+
+          <p className="text-sm text-gray-600 leading-relaxed mb-4">
+            Signature estates offering unparalleled privacy and bespoke architectural details.
+          </p>
+
+          {/* Arrow */}
+          <div className="text-[#a67c2d] text-lg mb-4">
+            →
+          </div>
+
+          {/* Image */}
+          <div className="w-full">
+            <img
+              src={mobileproperty} // replace with your actual image path
+              alt="Luxury Villa"
+              className="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+
+
+        <div className="mt-6 bg-[#cfd6e3] p-5">
+          <div className="text-[#a67c2d] text-xl mb-3">
+            ⛰
+          </div>
+
+          <h3 className="text-base font-semibold text-[#1a2e3b] mb-1">
+            Plots
+          </h3>
+
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Investment-grade land opportunities in developing sectors.
+          </p>
+        </div>
+      </div>
+
+
+      <div className="md:hidden  px-4 py-8">
+
+        {/* Header */}
+        <div className="flex justify-between items-start mb-6">
+          <div>
+            <p className="text-[11px] tracking-[0.2em] text-[#c8a84b] uppercase mb-2">
+              Curated Selection
+            </p>
+            <h2
+              className="text-2xl font-bold text-[#1a2e3b] leading-tight"
+              style={{ fontFamily: "'Playfair Display', serif" }}
+            >
+              Featured <br /> Properties
+            </h2>
+          </div>
+
+          <div className="text-right mt-6">
+            <p className="text-xs text-[#1a2e3b] flex items-center gap-1 justify-end">
+              VIEW <span>→</span>
+            </p>
+            <p className="text-xs text-[#1a2e3b] border-b border-[#c8a84b] inline-block">
+              ALL
+            </p>
+          </div>
+        </div>
+
+
+        <div className="relative px-4 py-6 mb-4">
+          <img
+            src={featuredproperty1} // replace with your image
+            alt="property"
+            className="w-full h-auto object-cover"
+          />
+
+
+          <span className="absolute top-3 left-3 bg-white text-[10px] px-2 py-1">
+            AVAILABLE
+          </span>
+        </div>
+
+
+        <p className="text-lg font-semibold text-[#1a2e3b] mb-1">
+          ₹3.45 Cr
+        </p>
+
+
+        <h3 className="text-sm font-semibold text-[#1a2e3b] mb-1">
+          The Celestial Penthouse
+        </h3>
+
+        <p className="text-xs text-gray-500 mb-3">
+          Downtown Hub, Floor 42
+        </p>
+
+        {/* Divider */}
+        <div className="border-t border-gray-300 mb-3"></div>
+
+
+        <div className="flex justify-between text-[11px] text-gray-500">
+          <span>🛏 4 Beds</span>
+          <span>🛁 3.5 Baths</span>
+          <span>📐 3,200 sqft</span>
+        </div>
+
+        <div className="md:hidden mt-5 px-4 py-6">
+
+          {/* Image Section */}
+          <div className="relative mb-4">
+            <img
+              src={featuredproperty2}
+              alt="estate"
+              className="w-full h-auto object-cover"
+            />
+
+            {/* Tag */}
+            <span className="absolute top-3 left-3 bg-[#e5c07b] text-[10px] px-2 py-1">
+              SIGNATURE
+            </span>
+          </div>
+
+          {/* Price */}
+          <p className="text-lg font-semibold text-[#1a2e3b] mb-1">
+            ₹1.20 Cr
+          </p>
+
+          {/* Title */}
+          <h3 className="text-sm font-semibold text-[#1a2e3b] mb-1">
+            Harsha Woods Estate
+          </h3>
+
+          {/* Location */}
+          <p className="text-xs text-gray-500 mb-3">
+            Oakridge Enclave
+          </p>
+
+          {/* Divider */}
+          <div className="border-t border-gray-300 mb-3"></div>
+
+          {/* Features */}
+          <div className="flex justify-between text-[11px] text-gray-500">
+            <span>🛏 3 Beds</span>
+            <span>🛁 2 Baths</span>
+            <span>📐 2,400 sqft</span>
+          </div>
+
+        </div>
+
+        <div className="md:hidden  px-4 py-6">
+
+          {/* Image Section */}
+          <div className="relative mb-4">
+            <img
+              src={featuredproperty3} // replace with your image
+              alt="commercial property"
+              className="w-full h-auto object-cover"
+            />
+
+
+            <span className="absolute top-3 left-3 bg-white text-[10px] px-2 py-1">
+              COMMERCIAL
+            </span>
+          </div>
+
+
+          <p className="text-lg font-semibold text-[#1a2e3b] mb-1">
+            ₹8.75 Cr
+          </p>
+
+
+          <h3 className="text-sm font-semibold text-[#1a2e3b] mb-1">
+            The Quartz Plaza
+          </h3>
+
+
+          <p className="text-xs text-gray-500 mb-3">
+            Central Business District
+          </p>
+
+          {/* Divider */}
+          <div className="border-t border-gray-300 mb-3"></div>
+
+
+          <div className="flex justify-between text-[11px] text-gray-500">
+            <span>🏢 Offices</span>
+            <span>🏙 15 Units</span>
+            <span>📐 12,500 sqft</span>
+          </div>
+
+        </div>
+
+
+      </div>
+
+
+      <div className="block lg:hidden bg-[#021B33] px-4 py-6">
+
+        <div className="text-center mb-6">
+          <p className="text-[#C9A96E] text-xs tracking-widest uppercase">
+            Our Projects
+          </p>
+          <h2 className="text-white text-2xl font-semibold mt-2">
+            Gallery Preview
+          </h2>
+        </div>
+
+
+        <div className="flex flex-col gap-4">
+          <img
+            src={featuredproperty1}
+            alt=""
+            className="w-full h-40 object-cover"
+          />
+          <img
+            src={featuredproperty2}
+            alt=""
+            className="w-full h-40 object-cover"
+          />
+          <img
+            src={featuredproperty3}
+            alt=""
+            className="w-full h-40 object-cover"
+          />
+        </div>
+      </div>
+
+      <div className="block lg:hidden bg-[#E6EBF2] px-4 py-6 ">
+
+        <h2 className="text-[#1E2A38] text-2xl font-semibold leading-snug mb-6">
+          Why Choose <br /> Omshree Harsha?
+        </h2>
+
+
+        <div className="flex flex-col gap-9">
+          {/* Item 1 */}
+          <div className="flex gap-4">
+            <div className="bg-[#E7C384] p-3 rounded">
+              <BadgeCheck className="text-black w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-[#1E2A38] font-semibold">
+                4+ Years Experience
+              </h3>
+              <p className="text-gray-600 text-sm mt-1">
+                A proven track record of delivering excellence in every square foot.
+              </p>
+            </div>
+          </div>
+
+          {/* Item 2 */}
+          <div className="flex gap-4">
+            <div className="bg-[#E7C384] p-3 rounded">
+              <ShieldCheck className="text-black w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-[#1E2A38] font-semibold">Trusted Deals</h3>
+              <p className="text-gray-600 text-sm mt-1">
+                Transparent processes ensuring complete security for your investments.
+              </p>
+            </div>
+          </div>
+
+          {/* Item 3 */}
+          <div className="flex gap-4">
+            <div className="bg-[#E7C384] p-3 rounded">
+              <Building2 className="text-black w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-[#1E2A38] font-semibold">Market Knowledge</h3>
+              <p className="text-gray-600 text-sm mt-1">
+                Expert insights that help you navigate complex real estate landscapes.
+              </p>
+            </div>
+          </div>
+
+          {/* Item 4 */}
+          <div className="flex gap-4">
+            <div className="bg-[#E7C384] p-3 rounded">
+              <Users className="text-black w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-[#1E2A38] font-semibold">E-Infra Partner</h3>
+              <p className="text-gray-600 text-sm mt-1">
+                Collaborating with industry leaders to bring sustainable infrastructure.
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+         <div className="block lg:hidden bg-[#0B2A45] px-4 py-8 mt-15">
+        <div className="flex flex-col items-center text-center">
+          {/* Icon */}
+          <div className="bg-[#E7C384] p-3 rounded mb-4">
+            <Building2 className="w-6 h-6 text-black" />
+          </div>
+
+          {/* Title */}
+          <h3 className="text-white text-lg font-semibold mb-2">
+            Wide Range
+          </h3>
+
+          {/* Description */}
+          <p className="text-gray-300 text-sm leading-relaxed max-w-xs mb-6">
+            From compact urban studios to expansive industrial plots, our
+            portfolio caters to every vision.
+          </p>
+
+          {/* Image */}
+          <img
+            src={handimage}
+            alt=""
+            className="w-full max-w-xs h-44 object-cover"
+          />
+        </div>
+      </div>
+
+      
+      </div>
+
+       <div className="block lg:hidden bg-[#0B2A45] px-4 py-6">
+      <div className="text-center">
+        {/* Heading */}
+        <h2 className="text-white text-3xl font-semibold leading-tight mb-4">
+          Looking <br />
+          for the <br />
+          Right <br />
+          Property?
+        </h2>
+
+        {/* Sub text */}
+        <p className="text-gray-300 text-sm leading-relaxed mb-6">
+          Connect with our consultants today for a personalized
+          property walkthrough.
+        </p>
+
+        {/* Button */}
+        <button className="bg-[#E7C384] text-[#1E2A38] px-8 py-3 text-sm tracking-widest">
+          GET IN TOUCH
+        </button>
+      </div>
+    </div>
+
+
+     
+
       {/* ───── WHY US SECTION ───── */}
 
-      <div className="bg-white py-16 px-6 mb-10">
+      <div className="bg-white py-16 px-6 mb-10 hidden sm:block">
 
         <p className="text-sm text-center font-semibold tracking-[0.2em] mb-10 mt-3 text-[#6b9ca8] uppercase">
           Why Us
@@ -332,48 +825,48 @@ function Home() {
 
         <div className="flex items-center justify-center">
 
-        <div className="max-w-6xl w-full mx-auto grid md:grid-cols-2 gap-10 items-center">
-          {/* Left Content */}
-          <div>
-            <h2
-              className="text-3xl md:text-4xl font-bold text-[#1a2e3b] mb-8"
-              style={{ fontFamily: "'Playfair Display', serif" }}
-            >
-              Why Choose Omshree Harsha?
-            </h2>
-            <div className="flex flex-col gap-6">
-              {reasons.map((item) => (
-                <div key={item.num} className="flex gap-4 items-start">
-                  <div className="min-w-[45px] h-11 bg-[#f0ece4] rounded-md flex items-center justify-center text-sm font-semibold text-[#1a2e3b]">
-                    {item.num}
+          <div className="max-w-6xl w-full mx-auto grid md:grid-cols-2 gap-10 items-center">
+            {/* Left Content */}
+            <div>
+              <h2
+                className="text-3xl md:text-4xl font-bold text-[#1a2e3b] mb-8"
+                style={{ fontFamily: "'Playfair Display', serif" }}
+              >
+                Why Choose Omshree Harsha?
+              </h2>
+              <div className="flex flex-col gap-6">
+                {reasons.map((item) => (
+                  <div key={item.num} className="flex gap-4 items-start">
+                    <div className="min-w-[45px] h-11 bg-[#f0ece4] rounded-md flex items-center justify-center text-sm font-semibold text-[#1a2e3b]">
+                      {item.num}
+                    </div>
+                    <div>
+                      <p className="text-base font-semibold text-[#1a2e3b] mb-1">
+                        {item.title}
+                      </p>
+                      <p className="text-sm text-gray-500 leading-relaxed">
+                        {item.desc}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-base font-semibold text-[#1a2e3b] mb-1">
-                      {item.title}
-                    </p>
-                    <p className="text-sm text-gray-500 leading-relaxed">
-                      {item.desc}
-                    </p>
-                  </div>
-                </div>
-              ))}
+                ))}
+              </div>
+            </div>
+
+            {/* Right Images */}
+            <div className="grid grid-cols-2 gap-4 h-[400px]">
+              <img
+                src={Architecture}
+                alt="architecture"
+                className="w-full h-100 object-cover rounded-lg"
+              />
+              <img
+                src={livingSpace}
+                alt="interior"
+                className="w-full h-80 mt-50 object-cover rounded-lg"
+              />
             </div>
           </div>
-
-          {/* Right Images */}
-          <div className="grid grid-cols-2 gap-4 h-[400px]">
-            <img
-              src={Architecture}
-              alt="architecture"
-              className="w-full h-100 object-cover rounded-lg"
-            />
-            <img
-              src={livingSpace}
-              alt="interior"
-              className="w-full h-80 mt-50 object-cover rounded-lg"
-            />
-          </div>
-        </div>
         </div>
       </div>
     </div>

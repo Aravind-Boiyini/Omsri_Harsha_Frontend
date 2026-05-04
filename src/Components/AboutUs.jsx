@@ -1,6 +1,7 @@
 import React from "react";
 import Abouthhero from '../assets/abouthero2.png'
 import About2 from '../assets/About2.png'
+import { DraftingCompass, Eye, Handshake, Rocket, ShieldCheck } from "lucide-react";
 
 function AboutUs() {
     return (
@@ -38,7 +39,7 @@ function AboutUs() {
 
                     <div className="bg-[#f1efed] rounded-xl p-8 border-t-4 border-orange-500 shadow-sm">
                         <div className="flex items-center gap-3 mb-4">
-                            <span className="text-orange-500 text-2xl">🚀</span>
+                            <span className="text-orange-500 text-2xl"><Rocket size={30} /></span>
                             <h2 className="text-2xl md:text-3xl font-serif font-semibold text-gray-800">
                                 Our <br /> Mission
                             </h2>
@@ -60,7 +61,7 @@ function AboutUs() {
 
                     <div className="bg-[#0f2a2a] rounded-xl p-8 shadow-sm text-white">
                         <div className="flex items-center gap-3 mb-4">
-                            <span className="text-orange-500 text-2xl">👁️</span>
+                            <span className="text-orange-500 text-2xl"><Eye size={20} /></span>
                             <h2 className="text-2xl md:text-3xl font-serif font-semibold">
                                 Our Vision
                             </h2>
@@ -147,7 +148,7 @@ function AboutUs() {
                     {/* CARD 1 */}
                     <div className="bg-[#ebe7e3] rounded-xl p-8 h-[320px] flex flex-col">
                         <div className="w-12 h-12 flex items-center justify-center bg-[#dedad6] rounded-lg mb-6">
-                            <span className="text-xl">🤝</span>
+                            <span className="text-xl text-orange-500"><Handshake size={20} /></span>
                         </div>
 
                         <h3 className="text-xl font-serif font-semibold text-gray-800">
@@ -163,7 +164,7 @@ function AboutUs() {
                     {/* CARD 2 */}
                     <div className="bg-[#ebe7e3] rounded-xl p-8 h-[320px] flex flex-col">
                         <div className="w-12 h-12 flex items-center justify-center bg-[#dedad6] rounded-lg mb-6">
-                            <span className="text-xl">🛡️</span>
+                            <span className="text-xl text-orange-500 "><ShieldCheck size={20} /></span>
                         </div>
 
                         <h3 className="text-xl font-serif font-semibold text-gray-800">
@@ -179,7 +180,7 @@ function AboutUs() {
                     {/* CARD 3 */}
                     <div className="bg-[#ebe7e3] rounded-xl p-8 h-[320px] flex flex-col">
                         <div className="w-12 h-12 flex items-center justify-center bg-[#dedad6] rounded-lg mb-6">
-                            <span className="text-xl">📐</span>
+                            <span className="text-xl text-orange-500"><DraftingCompass size={20} /></span>
                         </div>
 
                         <h3 className="text-xl font-serif font-semibold text-gray-800">

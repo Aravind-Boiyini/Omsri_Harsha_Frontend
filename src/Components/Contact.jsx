@@ -53,8 +53,8 @@ function Contact() {
                                 <h3 className="text-md font-serif text-[#2a231d] mb-2">
                                     Phone Number
                                 </h3>
-                                <p className="text-gray-600 text-sm">+91 (80) 2345 6789</p>
-                                <p className="text-gray-600 text-sm">+91 98765 43210</p>
+                                <a href="tel:+919346858826"><p className="text-gray-600 text-sm">+91 93468 58826</p></a>
+                                <a href="tel:+919876543210"><p className="text-gray-600 text-sm">+91 98765 43210</p></a>
                             </div>
                         </div>
 
@@ -68,12 +68,15 @@ function Contact() {
                                 <h3 className="text-md font-serif text-[#2a231d] mb-2">
                                     Email Address
                                 </h3>
-                                <p className="text-gray-600 text-sm">
-                                    contact@omshreeharsha.com
-                                </p>
-                                <p className="text-gray-600 text-sm">
+                                <a
+                                    href="mailto:omsriharshainfradevelopers@gmail.com"
+                                    className="text-gray-600 text-sm"
+                                >
+                                    omsriharshainfradevelopers@gmail.com
+                                </a>
+                                {/* <p className="text-gray-600 text-sm">
                                     sales@omshreeharsha.com
-                                </p>
+                                </p> */}
                             </div>
                         </div>
                     </div>

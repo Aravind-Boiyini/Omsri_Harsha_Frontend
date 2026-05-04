@@ -1,28 +1,31 @@
 import React from "react";
 import { Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import logo2 from "../../assets/logo2.png"
 
 function Footer() {
     return (
         <div>
-            <footer className="bg-gradient-to-r from-[#062f2f] to-[#021c1c] text-gray-300">
+            <footer className="bg-gradient-to-r from-[#062f2f] to-[#021c1c] text-gray-300 mt-5">
 
                 {/* Top Section */}
-                <div className=" px-6 py-12 grid md:grid-cols-3 gap-10 ml-15">
+                <div className=" px-6 py-12 grid md:grid-cols-3 gap-10 md:ml-15">
 
                     {/* Left */}
                     <div>
-                        <h2 className="text-white text-xl font-semibold mb-4">
-                            Omshree Harsha
-                        </h2>
-                        <p className="text-sm leading-6 text-gray-400">
+                        <img
+                            src={logo2}
+                            alt="logo"
+                            className="w-28 h-auto object-contain block -mb-3"
+                        />
+                        <p className="text-sm text-gray-400 leading-6 -mt-6">
                             Leading the luxury real estate market with architectural integrity
                             and a commitment to aspirational living.
                         </p>
                     </div>
 
                     {/* Middle */}
-                    <div className="ml-15">
+                    <div className="md:ml-15">
                         <h3 className="text-orange-400 text-sm font-semibold mb-4 tracking-wide">
                             QUICK LINKS
                         </h3>
@@ -46,8 +49,9 @@ function Footer() {
                         </p>
 
                         <div className="flex gap-4 text-orange-400">
-                            <Mail className="w-5 h-5 cursor-pointer" />
-                            <Phone className="w-5 h-5 cursor-pointer" />
+                            <a
+                                href="mailto:omsriharshainfradevelopers@gmail.com"><Mail className="w-5 h-5 cursor-pointer" /></a>
+                            <a href="tel:+919346858826"><Phone className="w-5 h-5 cursor-pointer" /></a>
                         </div>
                     </div>
 
