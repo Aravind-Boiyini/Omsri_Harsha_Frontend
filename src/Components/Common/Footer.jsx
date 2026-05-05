@@ -44,8 +44,8 @@ function Footer() {
                             CONTACT US
                         </h3>
                         <p className="text-sm text-gray-400 leading-6 mb-4">
-                            Corporate Office: 45th Floor, Sterling Heights, <br />
-                            Business District, Mumbai 400001
+                            Corporate Office: 3& 4 BHK  Luxury Duplex Villas, Thummaloor, Maheshwaram, ORR Exit- 14, Tukkuguda, <br />
+                            {/* Business District, Mumbai 400001 */}
                         </p>
 
                         <div className="flex gap-4 text-orange-400">
@@ -59,7 +59,7 @@ function Footer() {
 
                 {/* Bottom */}
                 <div className="border-t border-gray-700 text-center py-4 text-sm text-gray-500">
-                    © 2024 Omshree Harsha Real Estate. All Rights Reserved.
+                    © 2026 Omshree Harsha Real Estate. All Rights Reserved.
                 </div>
             </footer>
         </div>

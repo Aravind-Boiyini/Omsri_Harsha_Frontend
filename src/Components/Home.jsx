@@ -1,5 +1,5 @@
 import React from "react";
-import container from "../assets/Container.png";
+import container from "../assets/pngtree-buildings-in-the-middle-of-a-large-city-at-sunset-image_13135026.jpg";
 import office from "../assets/OfficeInterior.png";
 import Architecture from "../assets/Architecture.png";
 import livingSpace from "../assets/livingSpace.png";
